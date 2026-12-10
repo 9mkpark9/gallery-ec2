@@ -11,12 +11,12 @@ mkdir -p "$${APP_DIR}"
 chown -R ec2-user:ec2-user "$${APP_DIR}"
 
 # 3. 소스 클론 + 빌드
-# 앱 소스 저장소: https://github.com/{GITHUB_ACCOUNT_NAME}/gallery-ec2.git (아래 git clone 주소의 계정 이름을 변경한다)
+# 앱 소스 저장소: https://github.com/9mkpark9/gallery-ec2.git
 sudo -u ec2-user bash -lc "
 set -euo pipefail
 cd /home/ec2-user
 rm -rf workspace
-git clone --filter=blob:none --sparse https://github.com/kickscar-devops/gallery-ec2.git workspace
+git clone --filter=blob:none --sparse https://github.com/9mkpark9/gallery-ec2.git workspace
 cd workspace
 git sparse-checkout init --no-cone
 git sparse-checkout set app
